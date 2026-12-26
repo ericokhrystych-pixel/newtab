@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru" data-shape="cut" data-tiles="door" data-labels="on" data-mono="off" data-plate="dark" data-acc="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>новая вкладка</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v22L22 32H0z' fill='%23111'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<script src="js/boot.js"></script>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"><div id="bg-media"></div></div>
+
+<main id="board"></main>
+
+<div id="guides" aria-hidden="true"></div>
+<div id="frame" hidden>
+  <i class="hnd c" data-h="nw"></i><i class="hnd c" data-h="ne"></i><i class="hnd c" data-h="sw"></i><i class="hnd c" data-h="se"></i>
+  <i class="hnd v" data-h="n"></i><i class="hnd v" data-h="s"></i><i class="hnd s" data-h="w"></i><i class="hnd s" data-h="e"></i><i class="hnd r" data-h="rot"></i><b id="f-size"></b>
+</div>
+<div id="insp" hidden></div>
+<div id="bar" role="toolbar" aria-label="редактор экрана" inert>
+  <button data-a="link">ссылка</button><button data-a="pic">картинка</button><button data-a="group">группа</button><i></i><button data-a="reset" title="вернуть места и размеры, ссылки и картинки останутся">сбросить места</button><button data-a="undo" title="отменить, ctrl z">отменить</button><button data-a="done" class="main">готово</button>
+</div>
+
+<aside id="panel" aria-label="настройки" inert>
+  <header><h2>настройки</h2><button id="p-x" aria-label="закрыть настройки"></button></header>
+  <div id="p-tabs" role="tablist"></div>
+  <div id="p-body" role="tabpanel"></div>
+</aside>
+
+<dialog id="dlg" aria-label="ссылка"></dialog>
+<div id="drop" aria-hidden="true">
+  <div class="dz" data-zone="bg"><b>на фон</b><span>растянется на весь экран</span></div>
+  <div class="dz" data-zone="pic"><b>поверх</b><span>встанет картинкой, можно двигать</span></div>
+  <div class="dz" data-zone="link"><b>новая плитка</b><span>отпусти ссылку где угодно</span></div>
+</div>
+<div id="toasts"></div>
+<noscript>тут нужен javascript, включи его для этой страницы</noscript>
+
+<script src="js/util.js"></script>
+<script src="js/store.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/live.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/board.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/dialog.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
